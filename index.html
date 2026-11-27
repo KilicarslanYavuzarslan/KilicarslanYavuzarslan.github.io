@@ -145,6 +145,67 @@
     }
     li::marker { color: var(--gold-dark); }
 
+    /* ---------- Games ---------- */
+    .games { margin: 0 0 3.5rem; }
+
+    .game-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .game {
+      display: flex;
+      flex-direction: column;
+      border-top: 4px solid var(--gold-dark);
+      border-image: var(--gold) 1;
+      border-image-slice: 1;
+      background: #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .game img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      display: block;
+      background: var(--ink);
+    }
+
+    .game-body {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: 1.1rem 1.25rem 1.25rem;
+    }
+
+    .game h3 { margin: 0 0 0.25rem; font-size: 1.05rem; }
+
+    .game-meta {
+      color: var(--gold-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      margin-bottom: 0.75rem;
+    }
+
+    .game-desc { font-size: 0.95rem; line-height: 1.65; margin-bottom: 0.75rem; }
+
+    .game-role {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .game-role strong { color: var(--ink); }
+
+    .game-link {
+      margin-top: auto;
+      align-self: flex-start;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      font-size: 0.85rem;
+    }
+
     /* ---------- Footer ---------- */
     .footer-gold { height: 10px; background: var(--gold); }
     footer {
@@ -161,6 +222,7 @@
       .hero { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 24px; }
       .photo { max-width: 260px; }
       .columns { grid-template-columns: 1fr; gap: 2rem; }
+      .game-grid { grid-template-columns: 1fr; }
       .top-art { height: 110px; }
       .top-art .bar-thin  { top: 24px; }
       .top-art .bar-thick { top: 44px; height: 28px; }
@@ -239,6 +301,101 @@
       </section>
 
     </div>
+
+    <section id="games" class="games">
+      <h2>GAMES</h2>
+      <div class="game-grid">
+
+        <article class="game">
+          <img src="https://img.itch.zone/aW1nLzI0NTU1MjY3LnBuZw==/original/vcyZC8.png" alt="Hanoi Rush cover" loading="lazy">
+          <div class="game-body">
+            <h3>HANOI RUSH</h3>
+            <p class="game-meta">3D PLATFORMER · UNITY · 20 SECOND GAME JAM 2025</p>
+            <p class="game-desc">A parkour platformer built for a game jam. Climb a rotating Hanoi tower, collect coins, dodge falling rocks, and hit the button at the top to stop it.</p>
+            <p class="game-role"><strong>Role:</strong> Solo developer</p>
+            <a class="game-link" href="https://sarozs.itch.io/hanoi-rush" target="_blank" rel="noopener">PLAY ON ITCH.IO →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <img src="https://img.itch.zone/aW1nLzI1MTU0NDU0LnBuZw==/original/x94xOr.png" alt="The Sealed Heir cover" loading="lazy">
+          <div class="game-body">
+            <h3>THE SEALED HEIR</h3>
+            <p class="game-meta">2D NARRATIVE PLATFORMER · UNITY · TEAM OF 5</p>
+            <p class="game-desc">Travel between the past and the present, gathering the memories of old heroes to earn the throne and become the new ruler.</p>
+            <p class="game-role"><strong>Role:</strong> Developer, Game Designer, UI Designer</p>
+            <a class="game-link" href="https://sarozs.itch.io/the-sealed-heir" target="_blank" rel="noopener">PLAY ON ITCH.IO →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <img src="https://img.itch.zone/aW1nLzMxMzQxNzQ5LnBuZw==/original/whTTLm.png" alt="Patara cover" loading="lazy">
+          <div class="game-body">
+            <h3>PATARA</h3>
+            <p class="game-meta">NARRATIVE RPG · WOMAN GAME JAM 2026</p>
+            <p class="game-desc">A short narrative game that reimagines Plato's Allegory of the Cave in modern times.</p>
+            <p class="game-role"><strong>Role:</strong> Developer</p>
+            <a class="game-link" href="https://sarozs.itch.io/pattara" target="_blank" rel="noopener">VIEW ON ITCH.IO →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <img src="https://img.itch.zone/aW1nLzI2OTE2NzI5LnBuZw==/original/A6U88p.png" alt="Dungeonborn cover" loading="lazy">
+          <div class="game-body">
+            <h3>DUNGEONBORN</h3>
+            <p class="game-meta">ROGUELIKE · SAKURA GAME JAM</p>
+            <p class="game-desc">A simple roguelike about fighting and bargaining for your rebirth.</p>
+            <p class="game-role"><strong>Role:</strong> Developer</p>
+            <a class="game-link" href="https://sarozs.itch.io/dungeonborn" target="_blank" rel="noopener">VIEW ON ITCH.IO →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <img src="https://img.itch.zone/aW1nLzMwNTA3MTQyLnBuZw==/original/N2v8S0.png" alt="Snow-man: The Survival cover" loading="lazy">
+          <div class="game-body">
+            <h3>SNOW-MAN: THE SURVIVAL</h3>
+            <p class="game-meta">CARD STRATEGY · SURVIVAL</p>
+            <p class="game-desc">A snowman plays cards to build up his snow mass and weaken a fire mage. A season system makes summer far more dangerous than winter.</p>
+            <p class="game-role"><strong>Role:</strong> Developer</p>
+            <a class="game-link" href="https://flowkareinxd.itch.io/snowman-the-survival" target="_blank" rel="noopener">VIEW ON ITCH.IO →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <img src="https://img.itch.zone/aW1nLzI3NDUwODc5LnBuZw==/original/tKpvQu.png" alt="Duet With the Dead cover" loading="lazy">
+          <div class="game-body">
+            <h3>DUET WITH THE DEAD</h3>
+            <p class="game-meta">LOCAL CO-OP ACTION · GODOT · JAMSTICK JAM</p>
+            <p class="game-desc">A two-player defense game. Protect your tower from waves of enemies: one player fights on the ground, the other shoots from the tower, and you swap places by walking into it.</p>
+            <p class="game-role"><strong>Role:</strong> One of the developers</p>
+            <a class="game-link" href="https://david-capital-d.itch.io/duet-with-the-dead" target="_blank" rel="noopener">PLAY ON ITCH.IO →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <img src="https://img.itch.zone/aW1nLzI1MzIxMzI2LmpwZWc=/original/jM3pF3.jpeg" alt="Jungle Rhythm cover" loading="lazy">
+          <div class="game-body">
+            <h3>JUNGLE RHYTHM</h3>
+            <p class="game-meta">2D RHYTHM · UNITY · GLOBAL GAME JAM</p>
+            <p class="game-desc">Hit the arrow keys on the beat to keep an ancient tribal dance alive. Every miss cracks your mask, and the third one shatters it.</p>
+            <p class="game-role"><strong>Role:</strong> One of the developers</p>
+            <a class="game-link" href="https://tiyreks.itch.io/jungle-rhythm" target="_blank" rel="noopener">PLAY ON ITCH.IO →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <img src="https://img.itch.zone/aW1nLzMwNTA1ODc1LnBuZw==/original/knQ5zy.png" alt="Stellar Sweep cover" loading="lazy">
+          <div class="game-body">
+            <h3>STELLAR SWEEP</h3>
+            <p class="game-meta">PUZZLE · PROTOTYPE · BETA JAM 2</p>
+            <p class="game-desc">A minesweeper-like puzzle game about constellations.</p>
+            <p class="game-role"><strong>Role:</strong> Developer, Game Designer, UI Designer</p>
+            <a class="game-link" href="https://flowkareinxd.itch.io/stellarsweep" target="_blank" rel="noopener">VIEW ON ITCH.IO →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
 
   </main>
 
