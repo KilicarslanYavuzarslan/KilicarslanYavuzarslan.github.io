@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saroz | Indie Game Developer</title>
+  <meta name="description" content="Portfolio of Saroz, a solo indie game developer working with Unreal Engine 5.">
+
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181b22;
+      --text: #e6e8ec;
+      --muted: #9aa1ad;
+      --accent: #4da3ff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    section { padding: 3rem 0; }
+
+    h1 { font-size: 2.5rem; }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 0.25rem;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .hero { padding-top: 5rem; }
+    .hero p { color: var(--muted); font-size: 1.15rem; margin-top: 0.5rem; }
+
+    .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; }
+    .skills li {
+      background: var(--card);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .projects { display: grid; gap: 1rem; }
+    .project {
+      background: var(--card);
+      padding: 1.25rem;
+      border-radius: 10px;
+      border-left: 4px solid var(--accent);
+    }
+    .project h3 { margin-bottom: 0.25rem; }
+    .project p { color: var(--muted); margin-bottom: 0.5rem; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 2rem 0;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <section class="hero">
+      <h1>Hi, I'm Saroz.</h1>
+      <p>Solo indie game developer. I design and program PC games in Unreal Engine 5.</p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I'm an indie developer based in Istanbul, working toward making games full-time.
+        My focus is game design and gameplay programming, with an emphasis on
+        clean, maintainable, and optimized code.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Unreal Engine 5</li>
+        <li>C++</li>
+        <li>Blueprints</li>
+        <li>Unity / C#</li>
+        <li>Game Design</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Coming soon</h3>
+          <p>My first projects will be posted here.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        <a href="mailto:kilicarslanyavuzarslan2259@gmail.com">kilicarslanyavuzarslan2259@gmail.com</a> ·
+        <a href="https://github.com/KilicarslanYavuzarslan">GitHub</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Saroz
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
